@@ -28,5 +28,5 @@ jobs:
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v3
         with:
-          apiToken: 4k3_nWAzVBO8bnq8g-SAawpxggwGT09-7DYyXQRs
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           environment: ${{ github.ref == 'refs/heads/main' && 'production' || 'staging' }}
